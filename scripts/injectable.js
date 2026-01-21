@@ -8,7 +8,7 @@ if (injected_area){
 const navegation_bar = document.createElement('nav')
 
 const back_button_link = document.createElement('a')
-back_button_link.setAttribute('href', 'index.html')
+back_button_link.setAttribute('href', '../index.html')
 
 
 const back_button = document.createElement('button')
